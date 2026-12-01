@@ -30,8 +30,8 @@ EditorBuildSettings:
     path: Assets/Scenes/eglll/Level4.unity
     guid: 1aa30150c20566543854ae42eced059e
   - enabled: 1
-    path: Assets/Scenes/eglll/Level5.unity
-    guid: ed16403ba3de917459d1218d098ab685
+    path: Assets/Scenes/eglll/Level5 .unity
+    guid: 773b236e770d23b4c95f9ae050c7380d
   - enabled: 1
     path: Assets/Scenes/eglll/Level6.unity
     guid: 45b2f7cc0c65fb646a8f6468e36e7684
