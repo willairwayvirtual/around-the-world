@@ -886,7 +886,7 @@ RectTransform:
   - {fileID: 1812599736}
   - {fileID: 1180864426}
   - {fileID: 157291373}
-  m_Father: {fileID: 1412745552}
+  m_Father: {fileID: 1927963431}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -3108,7 +3108,6 @@ RectTransform:
   - {fileID: 1860248718}
   - {fileID: 1443417059}
   - {fileID: 1927963431}
-  - {fileID: 461611697}
   - {fileID: 818344145}
   - {fileID: 674931636}
   m_Father: {fileID: 0}
@@ -3560,7 +3559,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 07bca0daf5b79b54cbacd9caf4a6f2ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 1932193398}
+  player: {fileID: 0}
   offset: {x: 0, y: 0, z: 0}
 --- !u!114 &1554937833
 MonoBehaviour:
@@ -4446,6 +4445,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 252307107}
+  - {fileID: 461611697}
   m_Father: {fileID: 1412745552}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -5170,7 +5170,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2929252283123773939, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2929252285020697096, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
       propertyPath: m_AnchorMax.x
