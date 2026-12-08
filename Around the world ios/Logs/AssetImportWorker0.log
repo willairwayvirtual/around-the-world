@@ -15,7 +15,7 @@ C:/VisStudioProj/github/around-the-world/Around the world ios
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-50724
+56798
 Successfully changed project path to: C:/VisStudioProj/github/around-the-world/Around the world ios
 C:/VisStudioProj/github/around-the-world/Around the world ios
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -49,12 +49,12 @@ C:/VisStudioProj/github/around-the-world/Around the world ios
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [34936] Host "[IP] 192.168.1.110 [Port] 0 [Flags] 2 [Guid] 1669312319 [EditorId] 1669312319 [Version] 1048832 [Id] WindowsEditor(7,wij_ceo) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [13460] Host "[IP] 192.168.1.110 [Port] 0 [Flags] 2 [Guid] 2555324633 [EditorId] 2555324633 [Version] 1048832 [Id] WindowsEditor(7,wij_ceo) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [34936] Host "[IP] 192.168.1.110 [Port] 0 [Flags] 2 [Guid] 1669312319 [EditorId] 1669312319 [Version] 1048832 [Id] WindowsEditor(7,wij_ceo) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [13460] Host "[IP] 192.168.1.110 [Port] 0 [Flags] 2 [Guid] 2555324633 [EditorId] 2555324633 [Version] 1048832 [Id] WindowsEditor(7,wij_ceo) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with 13 workers.
-Refreshing native plugins compatible for Editor in 11.73 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 13.89 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.25f1 (530ae0ba3889)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/Resources/UnitySubsystems
@@ -70,7 +70,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56452
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56896
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
@@ -79,8 +79,8 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/VisionOSPlayer/UnityEditor.VisionOS.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.014169 seconds.
-- Loaded All Assemblies, in  0.291 seconds
+Registered in 0.013185 seconds.
+- Loaded All Assemblies, in  0.312 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Failed to load: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
@@ -89,39 +89,39 @@ Native extension for VisionOS target not found
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 266 ms
+Android Extension - Scanning For ADB Devices 248 ms
 Native extension for OSXStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.530 seconds
-Domain Reload Profiling: 819ms
-	BeginReloadAssembly (89ms)
+- Finished resetting the current domain, in  0.521 seconds
+Domain Reload Profiling: 831ms
+	BeginReloadAssembly (91ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (23ms)
-	RebuildNativeTypeToScriptingClass (6ms)
-	initialDomainReloadingComplete (52ms)
-	LoadAllAssembliesAndSetupDomain (119ms)
-		LoadAssemblies (89ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (128ms)
+		LoadAssemblies (92ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (116ms)
-			TypeCache.Refresh (115ms)
-				TypeCache.ScanAssembly (104ms)
+		AnalyzeDomain (123ms)
+			TypeCache.Refresh (121ms)
+				TypeCache.ScanAssembly (110ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (531ms)
+	FinalizeReload (521ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (491ms)
+		SetupLoadedEditorAssemblies (480ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (377ms)
-			SetLoadedEditorAssemblies (3ms)
+			InitializePlatformSupportModulesInManaged (360ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (2ms)
-			ProcessInitializeOnLoadAttributes (77ms)
-			ProcessInitializeOnLoadMethodAttributes (32ms)
+			ProcessInitializeOnLoadAttributes (81ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -129,8 +129,8 @@ Domain Reload Profiling: 819ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.553 seconds
-Refreshing native plugins compatible for Editor in 4.43 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.550 seconds
+Refreshing native plugins compatible for Editor in 5.26 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Failed to load: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
@@ -139,47 +139,47 @@ Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for OSXStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.431 seconds
-Domain Reload Profiling: 981ms
-	BeginReloadAssembly (116ms)
+- Finished resetting the current domain, in  0.439 seconds
+Domain Reload Profiling: 987ms
+	BeginReloadAssembly (117ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (22ms)
-	RebuildNativeTypeToScriptingClass (7ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (6ms)
 	initialDomainReloadingComplete (32ms)
-	LoadAllAssembliesAndSetupDomain (372ms)
-		LoadAssemblies (305ms)
+	LoadAllAssembliesAndSetupDomain (369ms)
+		LoadAssemblies (290ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (139ms)
-			TypeCache.Refresh (122ms)
-				TypeCache.ScanAssembly (107ms)
+		AnalyzeDomain (147ms)
+			TypeCache.Refresh (131ms)
+				TypeCache.ScanAssembly (118ms)
 			ScanForSourceGeneratedMonoScriptInfo (11ms)
 			ResolveRequiredComponents (4ms)
-	FinalizeReload (432ms)
+	FinalizeReload (440ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (317ms)
+		SetupLoadedEditorAssemblies (324ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (37ms)
+			InitializePlatformSupportModulesInManaged (36ms)
 			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (44ms)
-			ProcessInitializeOnLoadAttributes (211ms)
-			ProcessInitializeOnLoadMethodAttributes (15ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (214ms)
+			ProcessInitializeOnLoadMethodAttributes (14ms)
 			AfterProcessingInitializeOnLoad (7ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (5ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Refreshing native plugins compatible for Editor in 4.54 ms, found 4 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 3.80 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 3633 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 43 unused Assets / (61.5 KB). Loaded Objects now: 4091.
-Memory consumption went from 141.2 MB to 141.2 MB.
-Total: 2.310000 ms (FindLiveObjects: 0.208300 ms CreateObjectMapping: 0.050100 ms MarkObjects: 1.937900 ms  DeleteObjects: 0.112600 ms)
+Unloading 43 unused Assets / (61.2 KB). Loaded Objects now: 4091.
+Memory consumption went from 141.1 MB to 141.1 MB.
+Total: 2.283700 ms (FindLiveObjects: 0.212600 ms CreateObjectMapping: 0.059900 ms MarkObjects: 1.891700 ms  DeleteObjects: 0.118400 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -196,119 +196,74 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.449 seconds
-Refreshing native plugins compatible for Editor in 5.90 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Failed to load: C:/Program Files/Unity/Hub/Editor/2022.3.25f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
-Native extension for VisionOS target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.118 seconds
-Domain Reload Profiling: 1563ms
-	BeginReloadAssembly (149ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (29ms)
-	RebuildCommonClasses (28ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (31ms)
-	LoadAllAssembliesAndSetupDomain (228ms)
-		LoadAssemblies (304ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (13ms)
-			TypeCache.Refresh (5ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (1119ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (434ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (56ms)
-			SetLoadedEditorAssemblies (5ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (63ms)
-			ProcessInitializeOnLoadAttributes (280ms)
-			ProcessInitializeOnLoadMethodAttributes (22ms)
-			AfterProcessingInitializeOnLoad (9ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (8ms)
-Refreshing native plugins compatible for Editor in 7.09 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3612 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 34 unused Assets / (35.2 KB). Loaded Objects now: 4095.
-Memory consumption went from 138.4 MB to 138.4 MB.
-Total: 4.026100 ms (FindLiveObjects: 0.538100 ms CreateObjectMapping: 0.399700 ms MarkObjects: 3.001000 ms  DeleteObjects: 0.085800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
 Received Import Request.
-  Time since last request: 2002947.277402 seconds.
-  path: Assets/Scenes/Hotels/Level16.unity
-  artifactKey: Guid(ba4a18d477e63cd48b38bffaf3ef2523) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level16.unity using Guid(ba4a18d477e63cd48b38bffaf3ef2523) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '080430432d425200201a35d7dcb4105e') in 0.006465 seconds
+  Time since last request: 2055834.900807 seconds.
+  path: Assets/Scenes/eglll/Level1.unity
+  artifactKey: Guid(d8379187c7a5c994b806c81f792070c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level1.unity using Guid(d8379187c7a5c994b806c81f792070c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '626c5c939008d72f6c9050bedbfac91b') in 0.005255 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 8.886524 seconds.
-  path: Assets/Scenes/Hotels/Level17.unity
-  artifactKey: Guid(356468369ef0af94d8c31fbd07997d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level17.unity using Guid(356468369ef0af94d8c31fbd07997d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17ea6c5eea6e53dcb0c9bebff19ab896') in 0.003549 seconds
+  Time since last request: 22.992737 seconds.
+  path: Assets/Scenes/eglll/Level2.unity
+  artifactKey: Guid(792fc1fb616756e49b61e80f1c76b5b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level2.unity using Guid(792fc1fb616756e49b61e80f1c76b5b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73d212d68468ef5e10cb883045065ba4') in 0.001007 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 18.804497 seconds.
-  path: Assets/Scenes/Hotels/Level19.unity
-  artifactKey: Guid(f9b4efa4b7d221943bd26bc8835599fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level19.unity using Guid(f9b4efa4b7d221943bd26bc8835599fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e7b974b0fdd61fb5bbf56f2bb795605') in 0.003481 seconds
+  Time since last request: 10.841832 seconds.
+  path: Assets/Scenes/eglll/Level3.unity
+  artifactKey: Guid(cd1d4a44467f045de83f0ac5c8fe8ae1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level3.unity using Guid(cd1d4a44467f045de83f0ac5c8fe8ae1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e45601397fd2d9ca2d874e5a79ef9b22') in 0.001098 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 35.228448 seconds.
-  path: Assets/Scenes/Hotels/Level20.unity
-  artifactKey: Guid(d0b6dc386bf96d640959ee73309b130d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level20.unity using Guid(d0b6dc386bf96d640959ee73309b130d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f9f3827cd8232dc26ced58b6c88f80a') in 0.000804 seconds
+  Time since last request: 20.947060 seconds.
+  path: Assets/Scenes/eglll/Level4.unity
+  artifactKey: Guid(1aa30150c20566543854ae42eced059e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level4.unity using Guid(1aa30150c20566543854ae42eced059e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bd01d4ba33ea37a61c2f60959a2339f3') in 0.001135 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 6.739639 seconds.
-  path: Assets/Scenes/Hotels/Level21.unity
-  artifactKey: Guid(2377dc829db0eb547b9f82b04bbef167) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level21.unity using Guid(2377dc829db0eb547b9f82b04bbef167) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a70f3586258462544012bdd5715127d9') in 0.000995 seconds
+  Time since last request: 60.205380 seconds.
+  path: Assets/Scenes/eglll/Level5 .unity
+  artifactKey: Guid(773b236e770d23b4c95f9ae050c7380d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level5 .unity using Guid(773b236e770d23b4c95f9ae050c7380d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6db20d3ebf0f01793c43a4d048f7c527') in 0.003487 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 5.190125 seconds.
-  path: Assets/Scenes/Hotels/Level22.unity
-  artifactKey: Guid(80dd5d539b0fc2f42b97a0fd12bff8e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hotels/Level22.unity using Guid(80dd5d539b0fc2f42b97a0fd12bff8e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cdf38b0ee24e0ab17c3ea622065e801f') in 0.004127 seconds
+  Time since last request: 45.650883 seconds.
+  path: Assets/Scenes/eglll/Level6.unity
+  artifactKey: Guid(45b2f7cc0c65fb646a8f6468e36e7684) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level6.unity using Guid(45b2f7cc0c65fb646a8f6468e36e7684) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f33aa3aa21b6da63c502d95261888c8f') in 0.001315 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 31.701076 seconds.
+  path: Assets/Scenes/eglll/Level7.unity
+  artifactKey: Guid(60941d32611f2614b8195ed1fe121dae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level7.unity using Guid(60941d32611f2614b8195ed1fe121dae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b4da4a6650adc6645cef992bc2ab96e') in 0.001153 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 46.569229 seconds.
+  path: Assets/Scenes/eglll/Level8.unity
+  artifactKey: Guid(18ff680a1eb8e7847a0335b4289d2853) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level8.unity using Guid(18ff680a1eb8e7847a0335b4289d2853) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b7ac661b9bf18d46d28d7915d6cf8b9') in 0.000926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.036649 seconds.
+  path: Assets/Scenes/eglll/Level9.unity
+  artifactKey: Guid(358ee7c3ca892874fb87767fc25c2ce4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/eglll/Level9.unity using Guid(358ee7c3ca892874fb87767fc25c2ce4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6be383ca141d3f00f810c662b654f2a3') in 0.000872 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
