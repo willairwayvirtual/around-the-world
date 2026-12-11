@@ -822,6 +822,7 @@ m_ResolvedPackages:
     - 1.9.12
     - 1.9.13
     - 2.0.0-exp.1
+    - 2.0.0-exp.2
     compatible:
     - 1.9.2
     - 1.9.4
